@@ -2,7 +2,7 @@
 name = "readmeforge"
 version = "1.0.0"
 description = "A lightweight interactive README generator."
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = {file = "LICENSE"}
 readme = "README.md"
 
